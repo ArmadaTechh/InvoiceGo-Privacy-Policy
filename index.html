@@ -1,0 +1,425 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Privacy Policy — InvoiceGo by Armadatech</title>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #030906;
+    --bg2: #080f0a;
+    --bg3: #0c1a0f;
+    --green1: #2d7a48;
+    --green2: #1a5c34;
+    --green3: #0d2a18;
+    --green4: #3a9e60;
+    --text-primary: #c8eed8;
+    --text-secondary: #7ab894;
+    --text-muted: #3a6b4e;
+    --border: #1a3322;
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    background: var(--bg);
+    color: var(--text-primary);
+    font-family: 'DM Sans', sans-serif;
+    font-size: 15px;
+    line-height: 1.75;
+    min-height: 100vh;
+  }
+
+  /* subtle dot grid bg */
+  body::before {
+    content: '';
+    position: fixed;
+    inset: 0;
+    background-image: radial-gradient(circle, #1a3322 1px, transparent 1px);
+    background-size: 54px 54px;
+    opacity: 0.35;
+    pointer-events: none;
+    z-index: 0;
+  }
+
+  .wrap {
+    position: relative;
+    z-index: 1;
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 0 24px 80px;
+  }
+
+  /* ── HEADER ── */
+  header {
+    padding: 48px 0 40px;
+    border-bottom: 1px solid var(--border);
+    margin-bottom: 48px;
+  }
+  .logo-row {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 28px;
+  }
+  .logo-box {
+    width: 42px; height: 42px;
+    background: var(--bg3);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    display: flex; align-items: center; justify-content: center;
+  }
+  .logo-box svg { width: 22px; height: 22px; }
+  .logo-name {
+    font-family: 'DM Serif Display', serif;
+    font-size: 20px;
+    color: var(--text-primary);
+    letter-spacing: -0.3px;
+  }
+  .logo-name span { color: var(--green4); }
+  header h1 {
+    font-family: 'DM Serif Display', serif;
+    font-size: clamp(28px, 5vw, 42px);
+    font-weight: 400;
+    color: var(--text-primary);
+    letter-spacing: -0.5px;
+    line-height: 1.15;
+    margin-bottom: 14px;
+  }
+  .meta {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+  }
+  .meta-item {
+    font-size: 12px;
+    color: var(--text-muted);
+    letter-spacing: 0.8px;
+    text-transform: uppercase;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+  }
+  .meta-dot {
+    width: 6px; height: 6px;
+    border-radius: 50%;
+    background: var(--green1);
+  }
+
+  /* ── TOC ── */
+  .toc {
+    background: var(--bg2);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    padding: 24px 28px;
+    margin-bottom: 48px;
+  }
+  .toc-title {
+    font-size: 11px;
+    letter-spacing: 1.2px;
+    text-transform: uppercase;
+    color: var(--text-muted);
+    margin-bottom: 16px;
+    font-weight: 600;
+  }
+  .toc ol {
+    list-style: none;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 8px 24px;
+  }
+  .toc ol li a {
+    font-size: 13px;
+    color: var(--text-secondary);
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    transition: color 0.15s;
+  }
+  .toc ol li a:hover { color: var(--green4); }
+  .toc ol li a::before {
+    content: '';
+    width: 16px; height: 1px;
+    background: var(--green2);
+    flex-shrink: 0;
+  }
+  @media(max-width: 540px) { .toc ol { grid-template-columns: 1fr; } }
+
+  /* ── SECTIONS ── */
+  section {
+    margin-bottom: 44px;
+    padding-bottom: 44px;
+    border-bottom: 1px solid var(--border);
+  }
+  section:last-of-type { border-bottom: none; }
+
+  .section-num {
+    font-size: 11px;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    color: var(--green2);
+    font-weight: 600;
+    margin-bottom: 8px;
+  }
+  h2 {
+    font-family: 'DM Serif Display', serif;
+    font-size: 22px;
+    font-weight: 400;
+    color: var(--text-primary);
+    letter-spacing: -0.2px;
+    margin-bottom: 18px;
+    scroll-margin-top: 32px;
+  }
+  p { color: var(--text-secondary); margin-bottom: 14px; }
+  p:last-child { margin-bottom: 0; }
+
+  ul, ol {
+    padding-left: 0;
+    list-style: none;
+    margin-bottom: 14px;
+  }
+  ul li, ol li {
+    color: var(--text-secondary);
+    padding: 6px 0 6px 20px;
+    position: relative;
+    border-bottom: 1px solid rgba(26,51,34,0.4);
+    font-size: 14px;
+  }
+  ul li:last-child, ol li:last-child { border-bottom: none; }
+  ul li::before {
+    content: '';
+    position: absolute;
+    left: 0; top: 16px;
+    width: 7px; height: 7px;
+    border-radius: 50%;
+    border: 1.5px solid var(--green1);
+  }
+  ol { counter-reset: li; }
+  ol li::before {
+    counter-increment: li;
+    content: counter(li);
+    position: absolute;
+    left: 0; top: 7px;
+    font-size: 11px;
+    font-weight: 600;
+    color: var(--green2);
+    letter-spacing: 0.5px;
+  }
+
+  /* info card */
+  .info-card {
+    background: var(--bg3);
+    border: 1px solid var(--border);
+    border-left: 3px solid var(--green1);
+    border-radius: 10px;
+    padding: 16px 20px;
+    margin-bottom: 16px;
+  }
+  .info-card p { margin: 0; font-size: 14px; }
+  .info-card strong { color: var(--text-primary); font-weight: 500; }
+
+  /* contact card */
+  .contact-card {
+    background: var(--bg2);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    padding: 24px 28px;
+    margin-top: 16px;
+  }
+  .contact-card .label {
+    font-size: 11px; letter-spacing: 1px; text-transform: uppercase;
+    color: var(--text-muted); margin-bottom: 6px; font-weight: 600;
+  }
+  .contact-card .value {
+    font-size: 15px; color: var(--green4); font-weight: 500;
+  }
+  .contact-card .rows { display: flex; flex-direction: column; gap: 16px; }
+
+  /* ── FOOTER ── */
+  footer {
+    margin-top: 60px;
+    padding-top: 28px;
+    border-top: 1px solid var(--border);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+  footer p { font-size: 12px; color: var(--text-muted); margin: 0; }
+  .footer-badge {
+    font-size: 11px;
+    color: var(--green2);
+    border: 1px solid var(--border);
+    padding: 4px 12px;
+    border-radius: 20px;
+    letter-spacing: 0.5px;
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header>
+    <div class="logo-row">
+      <div class="logo-box">
+        <svg viewBox="0 0 24 24" fill="none" stroke="#2d7a48" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
+          <polyline points="14 2 14 8 20 8"/>
+          <line x1="8" y1="13" x2="16" y2="13"/>
+          <line x1="8" y1="17" x2="12" y2="17"/>
+        </svg>
+      </div>
+      <div class="logo-name">Invoice<span>Go</span></div>
+    </div>
+    <h1>Privacy Policy</h1>
+    <div class="meta">
+      <div class="meta-item"><div class="meta-dot"></div>Effective: 1 June 2025</div>
+      <div class="meta-item"><div class="meta-dot"></div>Last updated: 1 June 2025</div>
+      <div class="meta-item"><div class="meta-dot"></div>Armadatech</div>
+    </div>
+  </header>
+
+  <!-- TOC -->
+  <div class="toc">
+    <div class="toc-title">Contents</div>
+    <ol>
+      <li><a href="#s1">Information We Collect</a></li>
+      <li><a href="#s2">How We Use Your Information</a></li>
+      <li><a href="#s3">Data Storage & Security</a></li>
+      <li><a href="#s4">Third-Party Services</a></li>
+      <li><a href="#s5">Your Rights</a></li>
+      <li><a href="#s6">Children's Privacy</a></li>
+      <li><a href="#s7">Changes to This Policy</a></li>
+      <li><a href="#s8">Contact Us</a></li>
+    </ol>
+  </div>
+
+  <div class="info-card">
+    <p>This Privacy Policy explains how <strong>Armadatech</strong> ("we", "our", or "us") collects, uses, and protects your information when you use <strong>InvoiceGo</strong>. By using the app, you agree to the terms described below.</p>
+  </div>
+
+  <!-- 1 -->
+  <section id="s1">
+    <div class="section-num">01</div>
+    <h2>Information We Collect</h2>
+    <p>We collect only the information necessary to provide and improve InvoiceGo. This includes:</p>
+    <ul>
+      <li><strong style="color:var(--text-primary);font-weight:500;">Account information</strong> — your name and email address when you register</li>
+      <li><strong style="color:var(--text-primary);font-weight:500;">Invoice data</strong> — client names, addresses, amounts, and payment details you enter</li>
+      <li><strong style="color:var(--text-primary);font-weight:500;">Payment information</strong> — subscription billing handled securely via RevenueCat and the App Store / Play Store. We do not store card details</li>
+      <li><strong style="color:var(--text-primary);font-weight:500;">Usage data</strong> — anonymised data on how you use the app to help us improve features</li>
+      <li><strong style="color:var(--text-primary);font-weight:500;">Device information</strong> — device type, operating system, and app version for support purposes</li>
+    </ul>
+  </section>
+
+  <!-- 2 -->
+  <section id="s2">
+    <div class="section-num">02</div>
+    <h2>How We Use Your Information</h2>
+    <p>Your data is used solely to provide the InvoiceGo service. Specifically we use it to:</p>
+    <ul>
+      <li>Create and manage your InvoiceGo account</li>
+      <li>Generate, store, and send your invoices</li>
+      <li>Process your Pro subscription via RevenueCat</li>
+      <li>Send important service notifications and updates</li>
+      <li>Improve app performance and fix issues</li>
+      <li>Respond to your support requests</li>
+    </ul>
+    <p>We do <strong style="color:var(--text-primary);font-weight:500;">not</strong> sell, rent, or share your personal data with third parties for marketing purposes.</p>
+  </section>
+
+  <!-- 3 -->
+  <section id="s3">
+    <div class="section-num">03</div>
+    <h2>Data Storage & Security</h2>
+    <p>Your data is stored securely using industry-standard encryption. We take reasonable technical and organisational measures to protect your information against unauthorised access, loss, or misuse.</p>
+    <ul>
+      <li>All data transmitted between the app and our servers is encrypted via HTTPS/TLS</li>
+      <li>Invoice data is backed up securely to the cloud when you enable this feature</li>
+      <li>We retain your data for as long as your account is active</li>
+      <li>You may request deletion of your data at any time by contacting us</li>
+    </ul>
+  </section>
+
+  <!-- 4 -->
+  <section id="s4">
+    <div class="section-num">04</div>
+    <h2>Third-Party Services</h2>
+    <p>InvoiceGo uses the following trusted third-party services to operate:</p>
+    <ul>
+      <li><strong style="color:var(--text-primary);font-weight:500;">RevenueCat</strong> — manages in-app subscriptions and purchase verification</li>
+      <li><strong style="color:var(--text-primary);font-weight:500;">Apple App Store / Google Play Store</strong> — handles payment processing for Pro subscriptions</li>
+      <li><strong style="color:var(--text-primary);font-weight:500;">Cloud storage provider</strong> — stores your encrypted invoice data for backup and sync</li>
+    </ul>
+    <p>Each of these services has their own privacy policy and data handling practices. We encourage you to review them.</p>
+  </section>
+
+  <!-- 5 -->
+  <section id="s5">
+    <div class="section-num">05</div>
+    <h2>Your Rights</h2>
+    <p>You have full control over your personal data. You have the right to:</p>
+    <ul>
+      <li>Access the personal data we hold about you</li>
+      <li>Request correction of inaccurate information</li>
+      <li>Request deletion of your account and all associated data</li>
+      <li>Export your invoice data at any time from within the app</li>
+      <li>Opt out of non-essential communications</li>
+      <li>Lodge a complaint with your local data protection authority</li>
+    </ul>
+    <p>To exercise any of these rights, contact us at the details below and we will respond within 30 days.</p>
+  </section>
+
+  <!-- 6 -->
+  <section id="s6">
+    <div class="section-num">06</div>
+    <h2>Children's Privacy</h2>
+    <p>InvoiceGo is not intended for use by children under the age of 13. We do not knowingly collect personal information from children under 13. If you believe a child has provided us with personal information, please contact us immediately and we will take steps to delete it.</p>
+  </section>
+
+  <!-- 7 -->
+  <section id="s7">
+    <div class="section-num">07</div>
+    <h2>Changes to This Policy</h2>
+    <p>We may update this Privacy Policy from time to time to reflect changes in our practices or for legal, regulatory, or operational reasons. When we do:</p>
+    <ul>
+      <li>The updated policy will be posted in the app and on this page</li>
+      <li>The "Last updated" date at the top will be revised</li>
+      <li>For significant changes, we will notify you via email or an in-app notification</li>
+    </ul>
+    <p>Continued use of InvoiceGo after changes are posted constitutes your acceptance of the revised policy.</p>
+  </section>
+
+  <!-- 8 -->
+  <section id="s8">
+    <div class="section-num">08</div>
+    <h2>Contact Us</h2>
+    <p>If you have any questions, concerns, or requests regarding this Privacy Policy or your data, please reach out to us:</p>
+    <div class="contact-card">
+      <div class="rows">
+        <div>
+          <div class="label">Company</div>
+          <div class="value">Armadatech</div>
+        </div>
+        <div>
+          <div class="label">App</div>
+          <div class="value">InvoiceGo</div>
+        </div>
+        <div>
+          <div class="label">Email</div>
+          <div class="value">privacy@armadatech.com</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2025 Armadatech. All rights reserved.</p>
+    <div class="footer-badge">InvoiceGo Privacy Policy</div>
+  </footer>
+
+</div>
+</body>
+</html>
